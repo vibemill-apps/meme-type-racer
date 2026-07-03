@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Typing Race</title>
+  <link rel="stylesheet" href="/static/game.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🧠 MEME TYPING RACE 🧠</h1>
+      <div id="stats">
+        <span id="timer">30</span>s
+        <span id="wpm">0</span> WPM
+        <span id="accuracy">100</span>% acc
+      </div>
+    </header>
+    <main>
+      <div id="meme-text"></div>
+      <input type="text" id="hidden-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+      <button id="start-btn">START RACE</button>
+    </main>
+    <div id="game-over-overlay" class="hidden">
+      <div class="modal">
+        <h2>GAME OVER</h2>
+        <p>WPM: <span id="final-wpm"></span></p>
+        <p>Accuracy: <span id="final-accuracy"></span>%</p>
+        <p>Enter initials:</p>
+        <input type="text" id="initials" maxlength="3" size="3">
+        <button id="submit-score">SUBMIT</button>
+        <button id="restart-btn">PLAY AGAIN</button>
+        <div id="leaderboard">
+          <h3>🏆 LEADERBOARD 🏆</h3>
+          <ol id="leaderboard-list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/static/game.js"></script>
+</body>
+</html>
+<!-- fix later -->
